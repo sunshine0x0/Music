@@ -5781,6 +5781,1001 @@
             ]
         },
         {
+            "ArtistName": "LE SSERAFIM",
+            "Genre": "K-Pop",
+            "BackgroundURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/back.jpg",
+            "Color1": "#A29FCC",
+            "Color2": "#A29FCC",
+            "Albums": [
+                {
+                    "AlbumName": "Made My Night",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Made%20My%20Night/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2026",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Made My Night",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Made My Night",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Made%20My%20Night/Made%20My%20Night.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "AEIOU",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Made My Night",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Made%20My%20Night/AEIOU.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "'PUREFLOW', Pt. 1",
+                    "Type": "Album",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2026",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Pureflow",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/Pureflow.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "BOOMPALA",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/BOOMPALA.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "CELEBRATION",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/CELEBRATION.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "Creatures",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/Creatures.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "iffy iffy",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/iffy%20iffy.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 6,
+                            "TrackName": "Need Your Company",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/Need%20Your%20Company.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 7,
+                            "TrackName": "Sonder",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/Sonder.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 8,
+                            "TrackName": "Saki",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/Saki.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 9,
+                            "TrackName": "Irony",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/Irony.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 10,
+                            "TrackName": "Trust Exercise",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/Trust%20Exercise.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 11,
+                            "TrackName": "Liminal Space",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "'PUREFLOW', Pt. 1",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/'PUREFLOW',%20Pt.%201/Liminal%20Space.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "SPAGHETTI",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/SPAGHETTI/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2025",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "SPAGHETTI",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "SPAGHETTI",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/SPAGHETTI/SPAGHETTI.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "Pearlies (My oyster is the world)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "SPAGHETTI",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/SPAGHETTI/Pearlies%20(My%20oyster%20is%20the%20world).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "SPAGHETTI (Member ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "SPAGHETTI",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/SPAGHETTI/SPAGHETTI%20(Member%20ver.).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "SPAGHETTI (English ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "SPAGHETTI",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/SPAGHETTI/SPAGHETTI%20(English%20ver.).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "the NOISE (Contains a Samples of Into The Night)",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/the%20NOISE%20(Contains%20a%20Samples%20of%20Into%20The%20Night)/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2025",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "the NOISE (Contains a Samples of Into The Night)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "the NOISE (Contains a Samples of Into The Night)",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/the%20NOISE%20(Contains%20a%20Samples%20of%20Into%20The%20Night)/the%20NOISE%20(Contains%20a%20Samples%20of%20Into%20The%20Night).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "butterflies (feat. TAEHYUN & KIM CHAEWON)",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/butterflies%20(feat.%20TAEHYUN%20&%20KIM%20CHAEWON)/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2025",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "butterflies (feat. TAEHYUN & KIM CHAEWON)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "butterflies (feat. TAEHYUN & KIM CHAEWON)",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/butterflies%20(feat.%20TAEHYUN%20&%20KIM%20CHAEWON)/butterflies%20(feat.%20TAEHYUN%20&%20KIM%20CHAEWON).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "DIFFERENT",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/DIFFERENT/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2025",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "DIFFERENT",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "DIFFERENT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/DIFFERENT/DIFFERENT.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "DIFFERENT (English ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "DIFFERENT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/DIFFERENT/DIFFERENT%20(English%20ver.).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "Kawaii (Prod. Gen Hoshino)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "DIFFERENT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/DIFFERENT/Kawaii%20(Prod.%20Gen%20Hoshino).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "HOT",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT%20(Single)/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2025",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "HOT",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "HOT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT%20(Single)/HOT.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "HOT (English ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "HOT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT%20(Single)/HOT%20(English%20ver.).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "HOT (Japanese ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "HOT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT%20(Single)/HOT%20(Japanese%20ver.).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "HOT",
+                    "Type": "EP",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2025",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Born Fire",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "HOT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT/Born%20Fire.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "HOT",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "HOT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT/HOT.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "Come Over",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "HOT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT/Come%20Over.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "Ash",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "HOT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT/Ash.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "So Cynical (Badum)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "HOT",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT/So%20Cynical%20(Badum).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "CRAZY",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2024",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "CRAZY",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/CRAZY.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "CRAZY (Japanese ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/CRAZY%20(Japanese%20ver.).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "CRAZY (English ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/CRAZY%20(English%20ver.).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "EASY (Japanese ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/EASY%20(Japanese%20ver.).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "EASY (English ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/EASY%20(English%20ver.).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 6,
+                            "TrackName": "Star Signs",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/Star%20Signs.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "CRAZY",
+                    "Type": "EP",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2024",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Chasing Lightning",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY/Chasing%20Lightning.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "CRAZY",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY/CRAZY.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "Pierrot",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY/Pierrot.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "1-800-hot-n-fun",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY/1-800-hot-n-fun.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "Crazier",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "CRAZY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY/Crazier.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "Smart (Remixes)",
+                    "Type": "EP",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Smart%20(Remixes)/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2024",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Smart",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Smart (Remixes)",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Smart%20(Remixes)/Smart.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "Smart (English ver.)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Smart (Remixes)",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Smart%20(Remixes)/Smart%20(English%20ver.).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "Smart (Chill Remix)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Smart (Remixes)",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Smart%20(Remixes)/Smart%20(Chill%20Remix).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "Smart (Festival House Remix)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Smart (Remixes)",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Smart%20(Remixes)/Smart%20(Festival%20House%20Remix).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "EASY",
+                    "Type": "EP",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/EASY/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2024",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Good Bones",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "EASY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/EASY/Good%20Bones.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "EASY",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "EASY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/EASY/EASY.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "Swan Song",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "EASY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/EASY/Swan%20Song.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "Smart",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "EASY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/EASY/Smart.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "We got so much",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "EASY",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/EASY/We%20got%20so%20much.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "Dresscode (Prod. imase)",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Dresscode%20(Prod.%20imase)/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2023",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Dresscode (Prod. imase)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Dresscode (Prod. imase)",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Dresscode%20(Prod.%20imase)/Dresscode%20(Prod.%20imase).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "Perfect Night",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Perfect%20Night/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2023",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Perfect Night",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Perfect Night",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Perfect%20Night/Perfect%20Night.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "Jewelry (Prod. imase)",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Jewelry%20(Prod.%20imase)/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2023",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Jewelry (Prod. imase)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Jewelry (Prod. imase)",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/Jewelry%20(Prod.%20imase)/Jewelry%20(Prod.%20imase).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "BASTIONS (Original Soundtrack), Pt. 4",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/BASTIONS%20(Original%20Soundtrack),%20Pt.%204/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2023",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Guardian",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "Guardian",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/BASTIONS%20(Original%20Soundtrack),%20Pt.%204/Guardian.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "UNFORGIVEN",
+                    "Type": "Album",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/UNFORGIVEN/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2023",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Burn the Bridge",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "UNFORGIVEN",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/UNFORGIVEN/Burn%20the%20Bridge.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "UNFORGIVEN",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "UNFORGIVEN",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/UNFORGIVEN/UNFORGIVEN.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "No-Return (Into the unknown)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "UNFORGIVEN",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/UNFORGIVEN/No-Return%20(Into%20the%20unknown).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "Eve, Psyche & The Bluebeard’s wife",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "UNFORGIVEN",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/UNFORGIVEN/Eve,%20Psyche%20&%20The%20Bluebeard’s%20wife.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "FEARNOT (Between you, me and the lamppost)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "UNFORGIVEN",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/UNFORGIVEN/FEARNOT%20(Between%20you,%20me%20and%20the%20lamppost).wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 6,
+                            "TrackName": "Flash Forward",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "UNFORGIVEN",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/UNFORGIVEN/Flash%20Forward.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 7,
+                            "TrackName": "Fire in the belly",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "UNFORGIVEN",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/UNFORGIVEN/Fire%20in%20the%20belly.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "ANTIFRAGILE",
+                    "Type": "EP",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/ANTIFRAGILE/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2022",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "The Hydra",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "ANTIFRAGILE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/ANTIFRAGILE/The%20Hydra.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "ANTIFRAGILE",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "ANTIFRAGILE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/ANTIFRAGILE/ANTIFRAGILE.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "Impurities",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "ANTIFRAGILE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/ANTIFRAGILE/Impurities.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "No Celestial",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "ANTIFRAGILE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/ANTIFRAGILE/No%20Celestial.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "Good Parts (when the quality is bad but I am)",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "ANTIFRAGILE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/ANTIFRAGILE/Good%20Parts%20(when%20the%20quality%20is%20bad%20but%20I%20am).wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "FEARLESS",
+                    "Type": "EP",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/FEARLESS/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#A29FCC",
+                    "Color2": "#A29FCC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2022",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "The World Is My Oyster",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "FEARLESS",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/FEARLESS/The%20World%20Is%20My%20Oyster.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "FEARLESS",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "FEARLESS",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/FEARLESS/FEARLESS.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "Blue Flame",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "FEARLESS",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/FEARLESS/Blue%20Flame.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "The Great Mermaid",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "FEARLESS",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/FEARLESS/The%20Great%20Mermaid.wav",
+                            "Unreleased": 0
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "Sour Grapes",
+                            "ArtistName": "LE SSERAFIM",
+                            "AlbumName": "FEARLESS",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/FEARLESS/Sour%20Grapes.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "ArtistName": "Hearts2Hearts",
             "Genre": "K-Pop",
             "BackgroundURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Hearts2Hearts/back.jpg",
