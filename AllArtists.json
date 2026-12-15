@@ -6096,7 +6096,7 @@
                     ]
                 },
                 {
-                    "AlbumName": "HOT",
+                    "AlbumName": "HOT (Single)",
                     "Type": "Single",
                     "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT%20(Single)/cover.jpg",
                     "AnimatedCoverURL": "",
@@ -6119,7 +6119,7 @@
                             "ID": 1,
                             "TrackName": "HOT",
                             "ArtistName": "LE SSERAFIM",
-                            "AlbumName": "HOT",
+                            "AlbumName": "HOT (Single)",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT%20(Single)/HOT.wav",
                             "Unreleased": 0
                         },
@@ -6127,7 +6127,7 @@
                             "ID": 2,
                             "TrackName": "HOT (English ver.)",
                             "ArtistName": "LE SSERAFIM",
-                            "AlbumName": "HOT",
+                            "AlbumName": "HOT (Single)",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT%20(Single)/HOT%20(English%20ver.).wav",
                             "Unreleased": 0
                         },
@@ -6135,7 +6135,7 @@
                             "ID": 3,
                             "TrackName": "HOT (Japanese ver.)",
                             "ArtistName": "LE SSERAFIM",
-                            "AlbumName": "HOT",
+                            "AlbumName": "HOT (Single)",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/HOT%20(Single)/HOT%20(Japanese%20ver.).wav",
                             "Unreleased": 0
                         }
@@ -6204,7 +6204,7 @@
                     ]
                 },
                 {
-                    "AlbumName": "CRAZY",
+                    "AlbumName": "CRAZY (Single)",
                     "Type": "Single",
                     "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/cover.jpg",
                     "AnimatedCoverURL": "",
@@ -6227,7 +6227,7 @@
                             "ID": 1,
                             "TrackName": "CRAZY",
                             "ArtistName": "LE SSERAFIM",
-                            "AlbumName": "CRAZY",
+                            "AlbumName": "CRAZY (Single)",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/CRAZY.wav",
                             "Unreleased": 0
                         },
@@ -6235,7 +6235,7 @@
                             "ID": 2,
                             "TrackName": "CRAZY (Japanese ver.)",
                             "ArtistName": "LE SSERAFIM",
-                            "AlbumName": "CRAZY",
+                            "AlbumName": "CRAZY (Single)",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/CRAZY%20(Japanese%20ver.).wav",
                             "Unreleased": 0
                         },
@@ -6243,7 +6243,7 @@
                             "ID": 3,
                             "TrackName": "CRAZY (English ver.)",
                             "ArtistName": "LE SSERAFIM",
-                            "AlbumName": "CRAZY",
+                            "AlbumName": "CRAZY (Single)",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/CRAZY%20(English%20ver.).wav",
                             "Unreleased": 0
                         },
@@ -6251,7 +6251,7 @@
                             "ID": 4,
                             "TrackName": "EASY (Japanese ver.)",
                             "ArtistName": "LE SSERAFIM",
-                            "AlbumName": "CRAZY",
+                            "AlbumName": "CRAZY (Single)",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/EASY%20(Japanese%20ver.).wav",
                             "Unreleased": 0
                         },
@@ -6259,7 +6259,7 @@
                             "ID": 5,
                             "TrackName": "EASY (English ver.)",
                             "ArtistName": "LE SSERAFIM",
-                            "AlbumName": "CRAZY",
+                            "AlbumName": "CRAZY (Single)",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/EASY%20(English%20ver.).wav",
                             "Unreleased": 0
                         },
@@ -6267,7 +6267,7 @@
                             "ID": 6,
                             "TrackName": "Star Signs",
                             "ArtistName": "LE SSERAFIM",
-                            "AlbumName": "CRAZY",
+                            "AlbumName": "CRAZY (Single)",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/LE%20SSERAFIM/CRAZY%20(Single)/Star%20Signs.wav",
                             "Unreleased": 0
                         }
