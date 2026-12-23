@@ -1544,9 +1544,39 @@
             "ArtistName": "Chase Atlantic",
             "Genre": "Alternative",
             "BackgroundURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Chase%20Atlantic/back.jpg",
-            "Color1": "#ABDAF8",
-            "Color2": "#1EA0F4",
+            "Color1": "#151E31",
+            "Color2": "#556C89",
             "Albums": [
+                {
+                    "AlbumName": "WHEREVER YOU ARE",
+                    "Type": "Single",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Chase%20Atlantic/WHEREVER%20YOU%20ARE/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#2B6088",
+                    "Color2": "#91ACC9",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "Latest Release",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "WHEREVER YOU ARE",
+                            "ArtistName": "Chase Atlantic",
+                            "AlbumName": "WHEREVER YOU ARE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Chase%20Atlantic/WHEREVER%20YOU%20ARE/WHEREVER%20YOU%20ARE.wav",
+                            "Unreleased": 0
+                        }
+                    ]
+                },
                 {
                     "AlbumName": "LOST IN HEAVEN (HIGH AS HELL) [Deluxe]",
                     "Type": "Album",
