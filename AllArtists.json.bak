@@ -8891,6 +8891,378 @@
                     ]
                 }
             ]
+        },
+        {
+            "ArtistName": "ADÉLA",
+            "Genre": "Pop",
+            "BackgroundURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/back.jpg",
+            "Color1": "#641524",
+            "Color2": "#EEEEEC",
+            "Albums": [
+                {
+                    "AlbumName": "The Provocateur",
+                    "Type": "EP",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/The%20Provocateur/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#3D4453",
+                    "Color2": "#717D9A",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2025",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "Superscar",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "The Provocateur",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/The%20Provocateur/Superscar.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:14"
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "SexOnTheBeat",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "The Provocateur",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/The%20Provocateur/SexOnTheBeat.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:46"
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "MachineGirl",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "The Provocateur",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/The%20Provocateur/Machine%20Girl.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:36"
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "Homewrecked",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "The Provocateur",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/The%20Provocateur/Homewrecked.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:54"
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "Go",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "The Provocateur",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/The%20Provocateur/Go.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:45"
+                        },
+                        {
+                            "ID": 6,
+                            "TrackName": "DeathByDevotion",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "The Provocateur",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/The%20Provocateur/DeathByDevotion.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:16"
+                        },
+                        {
+                            "ID": 7,
+                            "TrackName": "FinallyApologizing",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "The Provocateur",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/The%20Provocateur/FinallyApologizing.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:21"
+                        }
+                    ]
+                },
+                {
+                    "AlbumName": "PRIMA",
+                    "Type": "Album",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#641524",
+                    "Color2": "#EEEEEC",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2026",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "KGB",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/KGB.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:38"
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "Nicole Kidman",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/Nicole%20Kidman.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:01"
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "I'm The Man",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/I'm%20The%20Man.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:30"
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "Boys",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/Boys.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:24"
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "Red Bottoms",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/Red%20Bottoms.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:06"
+                        },
+                        {
+                            "ID": 6,
+                            "TrackName": "Hitachi",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/Hitachi.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:36"
+                        },
+                        {
+                            "ID": 7,
+                            "TrackName": "Fantasize",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/Fantasize.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:03"
+                        },
+                        {
+                            "ID": 8,
+                            "TrackName": "Starving Artist",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/Starving%20Artist.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:00"
+                        },
+                        {
+                            "ID": 9,
+                            "TrackName": "Marijuana",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/Marijuana.flac",
+                            "Unreleased": 0,
+                            "Duration": "01:50"
+                        },
+                        {
+                            "ID": 10,
+                            "TrackName": "Therapy",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/Therapy.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:00"
+                        },
+                        {
+                            "ID": 11,
+                            "TrackName": "Ain't In LA",
+                            "ArtistName": "ADÉLA",
+                            "AlbumName": "PRIMA",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/AD%C3%89LA/PRIMA/Ain't%20In%20LA.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:04"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ArtistName": "Tyla",
+            "Genre": "Pop",
+            "BackgroundURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/back.jpg",
+            "Color1": "#030203",
+            "Color2": "#F7F1EA",
+            "Albums": [
+                {
+                    "AlbumName": "A*POP",
+                    "Type": "Album",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#030203",
+                    "Color2": "#F7F1EA",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "2026",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "IS IT LOVE",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/IS%20IT%20LOVE.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:07"
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "THAT GIRL",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/THAT%20GIRL.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:56"
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "KISS",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/KISS.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:20"
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "IS IT",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/IS%20IT.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:44"
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "FAIRYTALE (with Liquideep)",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/FAIRYTALE%20(with%20Liquideep).flac",
+                            "Unreleased": 0,
+                            "Duration": "03:28"
+                        },
+                        {
+                            "ID": 6,
+                            "TrackName": "DOUBLE BLIND",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/DOUBLE%20BLIND.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:28"
+                        },
+                        {
+                            "ID": 7,
+                            "TrackName": "FEEL SOMETHING",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/FEEL%20SOMETHING.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:32"
+                        },
+                        {
+                            "ID": 8,
+                            "TrackName": "RIGHT NOW",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/RIGHT%20NOW.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:05"
+                        },
+                        {
+                            "ID": 9,
+                            "TrackName": "MR. NONCHALANT",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/MR.%20NONCHALANT.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:17"
+                        },
+                        {
+                            "ID": 10,
+                            "TrackName": "SHE DID IT AGAIN (feat. Zara Larsson)",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/SHE%20DID%20IT%20AGAIN%20(feat.%20Zara%20Larsson).flac",
+                            "Unreleased": 0,
+                            "Duration": "03:33"
+                        },
+                        {
+                            "ID": 11,
+                            "TrackName": "CHANEL",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/CHANEL.flac",
+                            "Unreleased": 0,
+                            "Duration": "03:08"
+                        },
+                        {
+                            "ID": 12,
+                            "TrackName": "CRAZY OF ME (feat. MaWhoo)",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/CRAZY%20OF%20ME%20(feat.%20MaWhoo).flac",
+                            "Unreleased": 0,
+                            "Duration": "04:12"
+                        },
+                        {
+                            "ID": 13,
+                            "TrackName": "I DON'T CARE (feat. Babalwa)",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/I%20DON'T%20CARE%20(feat.%20Babalwa).flac",
+                            "Unreleased": 0,
+                            "Duration": "03:12"
+                        },
+                        {
+                            "ID": 14,
+                            "TrackName": "HOT TUBS",
+                            "ArtistName": "Tyla",
+                            "AlbumName": "A*POP",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Tyla/APOP/HOT%20TUBS.flac",
+                            "Unreleased": 0,
+                            "Duration": "02:57"
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }

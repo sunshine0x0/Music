@@ -582,9 +582,211 @@
             "ArtistName": "Doja Cat",
             "Genre": "Pop",
             "BackgroundURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/back.jpg",
-            "Color1": "#FFBD32",
-            "Color2": "#86D6FF",
+            "Color1": "#9F9D9C",
+            "Color2": "#865951",
             "Albums": [
+                {
+                    "AlbumName": "GIRLJUNK MIXTAPE",
+                    "Type": "Album",
+                    "CoverURL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/cover.jpg",
+                    "AnimatedCoverURL": "",
+                    "Color1": "#9F9D9C",
+                    "Color2": "#865951",
+                    "DoNotSpawnAlbum": false,
+                    "WhiteOutlines": false,
+                    "Timer": {
+                        "ReleaseDate": "Latest Release",
+                        "Timer": false,
+                        "Year": 0,
+                        "Month": 0,
+                        "Day": 0,
+                        "Hour": 0,
+                        "Minute": 0,
+                        "Second": 0
+                    },
+                    "Tracks": [
+                        {
+                            "ID": 1,
+                            "TrackName": "09",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/09.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 2,
+                            "TrackName": "uni",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/uni.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 3,
+                            "TrackName": "slide",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/slide.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 4,
+                            "TrackName": "kink (anything)",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/kink%20(anything).flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 5,
+                            "TrackName": "turn the lights ooon",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/turn%20the%20lights%20ooon.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 6,
+                            "TrackName": "chrome hearts (feat. Sully10x)",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/chrome%20hearts%20(feat.%20Sully10x).flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 7,
+                            "TrackName": "thru my head",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/thru%20my%20head.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 8,
+                            "TrackName": "i don't mind",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/i%20don't%20mind.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 9,
+                            "TrackName": "did i lie",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/did%20i%20lie.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 10,
+                            "TrackName": "sweet n salty",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/sweet%20n%20salty.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 11,
+                            "TrackName": "toot it",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/toot%20it.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 12,
+                            "TrackName": "what you wanting",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/what%20you%20wanting.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 13,
+                            "TrackName": "shampoo",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/shampoo.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 14,
+                            "TrackName": "day dream",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/day%20dream.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 15,
+                            "TrackName": "solace",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/solace.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 16,
+                            "TrackName": "appreciation",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/appreciation.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 17,
+                            "TrackName": "gang",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/gang.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 18,
+                            "TrackName": "wood holly",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/wood%20holly.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 19,
+                            "TrackName": "bitch i might be",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/bitch%20i%20might%20be.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        },
+                        {
+                            "ID": 20,
+                            "TrackName": "dick rider",
+                            "ArtistName": "Doja Cat",
+                            "AlbumName": "GIRLJUNK MIXTAPE",
+                            "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/Doja%20Cat/GIRLJUNK%20MIXTAPE/dick%20rider.flac",
+                            "Unreleased": 0,
+                            "Duration": "00:00"
+                        }
+                    ]
+                },
                 {
                     "AlbumName": "Vie",
                     "Type": "Album",
