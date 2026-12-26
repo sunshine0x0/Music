@@ -4817,7 +4817,8 @@
                             "ArtistName": "IVE",
                             "AlbumName": "WAVE",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/IVE/WAVE/Classic.wav",
-                            "Unreleased": 0
+                            "Unreleased": 0,
+                            "Duration": "03:32"
                         }
                     ]
                 },
@@ -5477,7 +5478,8 @@
                             "ArtistName": "aespa",
                             "AlbumName": "Rich Man - The 6th Mini Album",
                             "URL": "https://raw.githubusercontent.com/sunshine0x0/Music/main/aespa/Rich%20Man%20-%20The%206th%20Mini%20Album/Angel%2048.wav",
-                            "Unreleased": 0
+                            "Unreleased": 0,
+                            "Duration": "03:15"
                         },
                         {
                             "ID": 6,
